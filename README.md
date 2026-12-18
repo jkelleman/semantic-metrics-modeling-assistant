@@ -346,7 +346,7 @@ This represents the kind of human-centered design that enterprise data platforms
 ✅ **Mermaid Diagrams** - Modern visualizations for documentation  
 ✅ **Test Suite** - 34 pytest tests, run in CI
 
-See [IMPLEMENTATION_SUMMARY.md](IMPLEMENTATION_SUMMARY.md) for complete technical details.
+See [docs/enhancements](docs/enhancements) for the technical details.
 
 ## About
 
