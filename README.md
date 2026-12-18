@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.png" alt="Metrics your team can trust: an MCP agent that defines a metric from a plain-language request and shows the weights behind its trust score."></p>
+<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/card.png"><img src="assets/card.gif" alt="Metric definitions a team can trust. Lets a data team define a metric in plain language, then scores how much to trust it before it reaches a dashboard. Animation: Define Active Users, a trust bar at 50, tests added, Trust 65/100." width="100%"></picture></p>
 
 # Semantic Metrics Modeling Assistant
 
@@ -346,7 +346,7 @@ This represents the kind of human-centered design that enterprise data platforms
 ✅ **Mermaid Diagrams** - Modern visualizations for documentation  
 ✅ **Test Suite** - 34 pytest tests, run in CI
 
-See [IMPLEMENTATION_SUMMARY.md](IMPLEMENTATION_SUMMARY.md) for complete technical details.
+See [docs/enhancements](docs/enhancements) for the technical details.
 
 ## About
 
