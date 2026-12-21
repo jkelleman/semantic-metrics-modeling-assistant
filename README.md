@@ -2,10 +2,10 @@
 
 # Semantic Metrics Modeling Assistant
 
-[![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
-[![MCP](https://img.shields.io/badge/MCP-1.0-green.svg)](https://modelcontextprotocol.io)
-[![MCP Python SDK 1.x](https://img.shields.io/badge/MCP%20Python%20SDK-1.x-orange.svg)](https://github.com/modelcontextprotocol/python-sdk)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10+-2347e8.svg)](https://www.python.org/downloads/)
+[![MCP](https://img.shields.io/badge/MCP-1.0-ffe066.svg)](https://modelcontextprotocol.io)
+[![MCP Python SDK 1.x](https://img.shields.io/badge/MCP%20Python%20SDK-1.x-2347e8.svg)](https://github.com/modelcontextprotocol/python-sdk)
+[![License: MIT](https://img.shields.io/badge/License-MIT-ffe066.svg)](LICENSE)
 [![CI](https://github.com/jkelleman/semantic-metrics-modeling-assistant/actions/workflows/ci.yml/badge.svg)](https://github.com/jkelleman/semantic-metrics-modeling-assistant/actions/workflows/ci.yml)
 
 **An MCP agent that helps data teams define, validate, and visualize semantic metrics with enterprise-grade persistence, trust scoring, and BI integrations.**
